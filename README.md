@@ -1,5 +1,7 @@
 # airbnb-skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nikhonit-airbnb-skills-52bb767f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nikhonit-airbnb-skills-52bb767f)
+
 **Agent skills for Airbnb stay data.** Three drop-in skills that let any agent look up and search Airbnb listings — photos, reviews, host, pricing, and 12-month availability — over the [Staying API](https://stayingapi.com). One typed `Stay` contract that doesn't break when Airbnb reworks their site, available as REST **and** MCP.
 
 Free to use — [grab a key](https://stayingapi.com/app/keys) (100 credits, no card required) and you're calling Airbnb stay data from Claude, ChatGPT, Cursor, or your own agent loop in under two minutes.
